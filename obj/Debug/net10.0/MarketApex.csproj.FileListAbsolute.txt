@@ -1,0 +1,14 @@
+/home/dania/MarketApex/bin/Debug/net10.0/MarketApex
+/home/dania/MarketApex/bin/Debug/net10.0/MarketApex.deps.json
+/home/dania/MarketApex/bin/Debug/net10.0/MarketApex.runtimeconfig.json
+/home/dania/MarketApex/bin/Debug/net10.0/MarketApex.dll
+/home/dania/MarketApex/bin/Debug/net10.0/MarketApex.pdb
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.GeneratedMSBuildEditorConfig.editorconfig
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.AssemblyInfoInputs.cache
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.AssemblyInfo.cs
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.csproj.CoreCompileInputs.cache
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.dll
+/home/dania/MarketApex/obj/Debug/net10.0/refint/MarketApex.dll
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.pdb
+/home/dania/MarketApex/obj/Debug/net10.0/MarketApex.genruntimeconfig.cache
+/home/dania/MarketApex/obj/Debug/net10.0/ref/MarketApex.dll

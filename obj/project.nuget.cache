@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xO0qECJ0Wc8=",
+  "success": true,
+  "projectFilePath": "/home/dania/MarketApex/MarketApex.csproj",
+  "expectedPackageFiles": [
+    "/home/dania/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.9/microsoft.aspnetcore.app.ref.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
