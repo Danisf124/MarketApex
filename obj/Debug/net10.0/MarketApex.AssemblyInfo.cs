@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MarketApex")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0b44ecf57a08a5bae006eaef248b75d6d2475df")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61c6e8a1ff134f2c3c53d23e1c985d9455c4f73a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MarketApex")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MarketApex")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

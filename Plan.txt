@@ -5,7 +5,7 @@ Market Apex 2D стратегія на тему економіки, та зро�
 
 Base Build : In progress
 1. Створити Git. +
-2. Модель Player. -
+2. Модель Player. +
 3. Модель Region. -
 4. Модель Map. -
 5. Модель Company. -
